@@ -10,7 +10,6 @@ DATA = Path("outputs") / "jobs_clean_english.csv"
 LEX = Path("config") / "skills_lexicon.json"
 OUT = Path("outputs"); OUT.mkdir(exist_ok=True, parents=True)
 
-# --- reguli de sector bazate pe keywords in description ---
 SECTOR_RULES = {
     "IT": [
         "developer", "developers", "software", "engineer", "engineers", "programmer", "programmers",
