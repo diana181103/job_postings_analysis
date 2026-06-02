@@ -1,0 +1,48 @@
+{
+  "ai_anchor": [
+    "generative ai", "large language model", "chatgpt", "gpt", "bard", "llm",
+    "prompt engineering", "prompt optimization", "rag", "retrieval augmented generation",
+    "fine-tuning", "pretraining", "mlops", "model monitoring", "bias detection",
+    "ai safety", "multimodal", "transformer model", "deep learning model"
+  ],
+
+  "augment_anchor": [
+    "assist", "assistance", "support", "augment", "help", "aid", "enhance",
+    "collaborate", "co-create", "cooperate", "human-in-the-loop", "with humans",
+    "review", "oversight", "monitoring", "partnership", "hybrid intelligence",
+    "boost productivity", "decision support", "advisory", "guidance", "enhancing work"
+  ],
+
+  "automate_anchor": [
+    "automate", "automation", "automated", "replace", "replacing", "substitute",
+    "no human", "without humans", "fully automated", "autonomous", "self-driving",
+    "self-operating", "robotic process automation", "rpa", "unmanned", "eliminate jobs",
+    "machine only", "hands-free", "automatic"
+  ],
+
+  "domains": {
+    "legal": [
+      "legal research", "contract review", "case law", "compliance", "regulation",
+      "litigation", "paralegal", "attorney", "jurist", "corporate law", "intellectual property",
+      "ip law", "data privacy", "gdpr", "ethics", "forensic", "tribunal", "notary"
+    ],
+    "healthcare": [
+      "clinical", "patient", "patients", "radiology", "diagnosis", "diagnostic",
+      "medical", "doctor", "nurse", "hospital", "pharma", "pharmaceutical",
+      "oncology", "cardiology", "pediatrics", "therapy", "surgery", "dentist",
+      "public health", "veterinary", "laboratory", "biomedical"
+    ],
+    "software": [
+      "code", "coding", "repository", "deployment", "testing", "devops", "software",
+      "engineering", "bug fixing", "debugging", "integration", "pipeline",
+      "continuous delivery", "ci/cd", "docker", "kubernetes", "version control",
+      "git", "api development", "cloud", "backend", "frontend", "fullstack"
+    ],
+    "design": [
+      "creative", "design", "designer", "brand", "branding", "aesthetics",
+      "graphics", "graphic design", "illustration", "ux", "ui", "ux/ui",
+      "photoshop", "adobe", "figma", "sketch", "typography", "visual identity",
+      "motion graphics", "animation", "storyboard", "art director", "creative director"
+    ]
+  }
+}

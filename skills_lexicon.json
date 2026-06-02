@@ -1,0 +1,57 @@
+{
+  "AI_Data": [
+    "prompt engineering", "prompt optimization", "chatgpt", "gpt", "bard", "generative ai",
+    "large language model", "llm", "fine tuning", "fine-tuning", "pretraining",
+    "multimodal", "mlops", "model validation", "bias detection", "fairness",
+    "ai safety", "responsible ai", "trustworthy ai", "explainable ai", "xai",
+    "machine learning", "deep learning", "supervised learning", "unsupervised learning",
+    "reinforcement learning", "nlp", "natural language processing", "text mining",
+    "computer vision", "image recognition", "object detection", "speech recognition",
+    "retrieval augmented generation", "rag", "vector database", "pinecone", "weaviate",
+    "embedding model", "transformer", "bert", "gpt-4", "openai", "model monitoring",
+    "model deployment", "inference", "ai pipeline"
+  ],
+
+  "Routine": [
+    "data entry", "data encoding", "manual coding", "documentation",
+    "clerical", "repetitive tasks", "routine work", "back office",
+    "file management", "paperwork", "archiving", "scanning",
+    "formular completat", "procesare manuală", "saisie de données",
+    "büroarbeit", "manual transcription", "copy paste", "invoice entry",
+    "catalog update", "spreadsheet update"
+  ],
+
+  "Soft_Meta": [
+    "critical thinking", "analytical thinking", "complex problem solving",
+    "collaboration", "teamwork", "cooperation", "adaptability", "resilience",
+    "problem solving", "troubleshooting", "decision making", "judgment",
+    "ethical ai", "ethics", "responsibility", "sustainability",
+    "contextual awareness", "situational awareness",
+    "communication", "public speaking", "presentation", "negotiation",
+    "creativity", "innovation", "design thinking", "brainstorming",
+    "leadership skills", "emotional intelligence", "soft skills"
+  ],
+
+  "Domain_Specific": [
+    "python", "java", "javascript", "typescript", "c", "c++", "c#", "go", "golang", "php", "ruby", "r", "scala",
+    "sql", "mysql", "postgresql", "oracle", "nosql", "mongodb", "bigquery",
+    "cloud", "aws", "azure", "gcp", "google cloud", "devops", "docker", "kubernetes",
+    "cybersecurity", "infosec", "information security", "penetration testing", "red team", "blue team",
+    "compliance", "gdpr", "data privacy", "iso 27001", "sox compliance",
+    "legal research", "juridic", "drept", "case law", "litigation",
+    "healthcare", "medical", "doctor", "nurse", "clinical", "biotech", "pharma", "biology",
+    "finance", "banking", "accounting", "auditing", "economics", "treasury", "trading",
+    "law", "lawyer", "attorney", "jurist", "advocacy"
+  ],
+
+  "Leadership": [
+    "project management", "agile", "scrum", "kanban", "prince2", "pmi", "pmp",
+    "stakeholder management", "stakeholder communication",
+    "leadership", "mentoring", "coaching", "supervision",
+    "strategic", "strategic planning", "long-term planning",
+    "decision making", "executive decision", "ceo", "cto", "cfo", "cio", "coo",
+    "director", "senior manager", "vp", "vice president", "general manager",
+    "product owner", "program manager", "operations manager",
+    "change management", "organizational development"
+  ]
+}

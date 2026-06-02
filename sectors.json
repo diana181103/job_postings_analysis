@@ -1,0 +1,69 @@
+{
+    "IT": [
+        "developer", "developers", "software", "engineer", "engineers", "programmer", "programmers",
+        "devops", "cloud", "python", "java", "javascript", "typescript", "c++", "c#", "golang", "php", "ruby",
+        "sql", "nosql", "mongodb", "frontend", "back end", "backend", "fullstack", "full stack",
+        "data scientist", "data science", "data analyst", "machine learning", "ai", "artificial intelligence",
+        "nlp", "deep learning", "blockchain", "cybersecurity", "information security", "penetration tester",
+        "systems analyst", "network engineer", "it support", "helpdesk", "it consultant"
+    ],
+    "Healthcare": [
+        "nurse", "nurses", "doctor", "doctors", "medic", "medical", "healthcare", "health care",
+        "clinic", "clinics", "hospital", "hospitals", "pharma", "pharmaceutical", "pharmacist",
+        "patient", "patients", "patient care", "clinical", "clinician", "therapy", "therapist",
+        "dentist", "dentistry", "surgery", "surgeon", "surgical", "radiology", "oncology",
+        "pediatrics", "veterinary", "lab technician", "health assistant", "midwife"
+    ],
+    "Legal": [
+        "lawyer", "lawyers", "legal", "juridic", "paralegal", "attorney", "jurist", "jurists",
+        "litigation", "compliance", "regulation", "regulatory", "legislation", "jurisprudence",
+        "contract", "contracts", "corporate law", "intellectual property", "ip law",
+        "court", "tribunal", "notary", "advocate", "legal counsel", "solicitor", "barrister"
+    ],
+    "Education": [
+        "teacher", "teachers", "professor", "professors", "lecturer", "lecturers",
+        "instructor", "trainers", "trainer", "tutor", "curriculum", "didactic",
+        "school", "schools", "college", "colleges", "university", "universities",
+        "academic", "education", "educational", "training", "pedagogy", "mentor",
+        "coaching", "elearning", "distance learning"
+    ],
+    "Design": [
+        "designer", "designers", "artist", "artists", "creative", "illustrator", "branding",
+        "ux", "ui", "ux/ui", "graphic", "graphic design", "adobe", "photoshop", "illustrator",
+        "figma", "sketch", "3d", "3d design", "animation", "motion design", "typography",
+        "industrial design", "interior design", "fashion design", "product design",
+        "creative director", "art director"
+    ],
+    "Finance": [
+        "finance", "financial", "accountant", "accountants", "accounting",
+        "auditor", "audit", "bank", "banking", "investment", "investments",
+        "investor", "securities", "tax", "taxes", "insurance", "capital",
+        "pension", "fund", "funds", "trading", "equity", "hedge fund",
+        "derivatives", "actuary", "actuarial", "economist", "economics",
+        "treasury", "wealth management", "risk analyst", "portfolio manager"
+    ],
+    "Logistics": [
+        "driver", "drivers", "warehouse", "warehouses", "supply chain",
+        "logistics", "logistician", "shipping", "shipment", "transport",
+        "transportation", "delivery", "deliveries", "courier", "fleet",
+        "distribution", "import", "export", "freight", "supply planner",
+        "supply coordinator", "inventory", "stock manager"
+    ],
+    "Sales": [
+        "sales", "sale", "salesperson", "salespeople", "marketing", "marketer",
+        "business development", "bizdev", "customer success", "account manager",
+        "account executive", "account director", "key account", "client relations",
+        "crm", "retail", "store", "shop", "ecommerce", "merchandising",
+        "brand manager", "promotion", "promoter", "outreach", "lead generation",
+        "telemarketing", "call center", "inside sales", "outside sales"
+    ],
+    "Management": [
+        "manager", "managers", "management", "director", "directors",
+        "lead", "leader", "leaders", "leadership", "head of", "chief",
+        "officer", "executive", "ceo", "cto", "cfo", "cio", "coo",
+        "project manager", "program manager", "operations manager",
+        "supervisor", "supervisors", "team lead", "coordinator",
+        "board member", "board director", "strategy", "strategic",
+        "general manager", "business unit head"
+    ]
+}
